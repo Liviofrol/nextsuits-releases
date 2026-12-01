@@ -1,4 +1,4 @@
-# NextSuits — Releases
+# Triajus — Releases
 
 ## Português
 

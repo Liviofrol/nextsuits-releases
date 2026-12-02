@@ -7,7 +7,7 @@ Este repositório guarda só os instaladores do aplicativo da TriaJus para Windo
 - **Windows (10 e 11, 64 bits):** baixe `TriaJus-Setup-<versão>.exe`.
 - **macOS (Apple Silicon e Intel):** baixe `TriaJus-<versão>-universal.dmg`.
 
-Os outros arquivos (`.blockmap`, `latest.yml` e `.zip`) são usados nas atualizações. Não é preciso baixá-los.
+Não é preciso baixar os outros arquivos. O `.blockmap`, o `latest.yml` e o `.zip` são usados nas atualizações. Os dois arquivos "Source code" são criados automaticamente pelo GitHub em toda versão e não contêm o aplicativo.
 
 ## Por que o computador diz que o aplicativo não é reconhecido
 
@@ -31,4 +31,4 @@ Ainda não há versão para Linux.
 
 ## English
 
-Installers for the TriaJus desktop app, published by CI. No source code here. Windows: `TriaJus-Setup-<version>.exe`. macOS: `TriaJus-<version>-universal.dmg`. Both are unsigned (no Microsoft or Apple code-signing license yet, since the app is free), so Windows and macOS warn on first launch. Follow the steps above.
+Installers for the TriaJus desktop app, published by CI. No source code here. Windows: `TriaJus-Setup-<version>.exe`. macOS: `TriaJus-<version>-universal.dmg`. Both are unsigned (no Microsoft or Apple code-signing license yet, since the app is free), so Windows and macOS warn on first launch. Follow the steps above. The "Source code" archives on each release are GitHub's automatic snapshot of this README-only repo, not the app.
